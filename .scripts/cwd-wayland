@@ -35,9 +35,9 @@ if [ -e "$SWAYSOCK" ]; then
     first(
         recurse(.nodes[], .floating_nodes[])
         | select(.focused)
-        | (.app_id | match("^foot.*:([0-9]+)$").captures[0].string | tonumber)
+        | try (.app_id | match("^foot.*:([0-9]+)$").captures[0].string | tonumber)
         // .pid
-    )')"
+    ) // -1')"
 else
     PID=""
 fi
