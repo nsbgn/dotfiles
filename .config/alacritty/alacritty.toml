@@ -1,6 +1,6 @@
 [window]
 opacity = 1
-padding.x = 4
+padding.x = 0
 padding.y = 0
 
 [general]
@@ -9,14 +9,17 @@ import = [
 ]
 
 [font]
-# normal.family = "Cascadia Code PL"
-# bold.family = "Cascadia Code PL"
-# italic.family = "Cascadia Code PL"
-# bold_italic.family = "Cascadia Code PL"
+normal.family = "Cascadia Code"
+bold.family = "Cascadia Code"
+italic.family = "Cascadia Code"
+bold_italic.family = "Cascadia Code"
 size = 12.0
 
 [keyboard]
 bindings = [
+    {key = "ContextMenu", mods = "Control", chars = "\u001b"},
+    {key = "ContextMenu", mods = "Control|Shift", chars = "\u001b"},
+    {key = "ContextMenu", mods = "Control|Alt", chars = "\u001b"},
     {key = "Cancel", mods = "None", chars = "\u001b"},
     {key = "Cancel", mods = "Shift", chars = "\u001b"},
     {key = "Cancel", mods = "Alt", chars = "\u001b"},
